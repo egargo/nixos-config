@@ -3,7 +3,7 @@
 {
   environment.systemPackages = with pkgs; [
     ghostty
-    nvtopPackages.intel
+    nvtop
     ripgrep
   ];
 

@@ -5,6 +5,7 @@
     ./firefox.nix
     ./ghostty.nix
     ./gtk.nix
+    ./librewolf.nix
     ./neovim.nix
     ./packages.nix
     ./xdg.nix

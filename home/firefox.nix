@@ -23,18 +23,18 @@
         };
         search = {
           force = true;
-          default = "Brave";
-          privateDefault = "Brave";
+          default = "DuckDuckGo No-AI";
+          privateDefault = "DuckDuckGo No-AI";
           engines = {
             brave = {
-              name = "Brave";
+              name = "DuckDuckGo No-AI";
               urls = [
                 {
-                  template = "https://search.brave.com/search?q={searchTerms}";
+                  template = "https://noai.duckduckgo.com/?q={searchTerms}&kp=1&kaj=m";
                 }
               ];
-              icon = "https://cdn.search.brave.com/serp/v3/_app/immutable/assets/favicon.acxxetWH.ico";
-              definedAliases = [ "@b" ];
+              icon = "https://duckduckgo.com/static-assets/favicons/favicon.ico";
+              definedAliases = [ "@ddg" ];
             };
           };
         };
@@ -113,7 +113,7 @@
         Locked = true;
       };
       SearchEngines = {
-        Default = "Brave";
+        Default = "DuckDuckGo No-AI";
         PreventInstalls = true;
         Remove = [
           "Bing"
